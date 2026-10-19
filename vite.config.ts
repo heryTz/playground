@@ -11,7 +11,7 @@ const config = defineConfig({
   plugins: [
     devtools(),
     nitro({ preset: "bun", rollupConfig: { external: [/^@sentry\//] } }),
-    tanstackStart(),
+    tanstackStart({ router: { generatedRouteTree: "route-tree.gen.ts" } }),
     viteReact(),
   ],
 });

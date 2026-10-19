@@ -13,7 +13,7 @@
       "**/.vscode/**/*",
       "**/index.html",
       "**/vite.config.ts",
-      "!**/src/routeTree.gen.ts"
+      "!**/src/route-tree.gen.ts"
     ]
   },
   "formatter": {
@@ -31,7 +31,15 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true
+      "recommended": true,
+      "style": {
+        "useFilenamingConvention": {
+          "level": "error",
+          "options": {
+            "filenameCases": ["kebab-case"]
+          }
+        }
+      }
     }
   },
   "javascript": {

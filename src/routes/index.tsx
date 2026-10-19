@@ -1,8 +1,5 @@
-import Typography from "@mui/material/Typography";
 import { createFileRoute } from "@tanstack/react-router";
 
-export const Route = createFileRoute("/")({ component: Home });
+import { Home } from "src/components/home";
 
-function Home() {
-  return <Typography>Hello world!</Typography>;
-}
+export const Route = createFileRoute("/")({ component: Home });
