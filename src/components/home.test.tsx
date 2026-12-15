@@ -9,7 +9,7 @@ describe("Home", () => {
   test("renders", () => {
     render(
       <ThemeProvider theme={theme}>
-        <Home />
+        <Home callSecret={async () => ({})} />
       </ThemeProvider>,
     );
 
